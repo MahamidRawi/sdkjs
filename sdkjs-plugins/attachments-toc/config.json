@@ -1,0 +1,22 @@
+{
+	"name": "תוכן נספחים",
+	"nameLocale": { "en": "Attachments TOC" },
+	"guid": "asc.{C01A70C5-1234-5678-9ABC-DEF012345678}",
+	"version": "1.3.0",
+	"minVersion": "8.2.0",
+	"variations": [
+		{
+			"description": "Insert a styled attachments table of contents",
+			"url": "index.html",
+			"icons": ["resources/icon.png", "resources/icon@2x.png"],
+			"isViewer": false,
+			"EditorsSupport": ["word"],
+			"isVisual": true,
+			"isModal": false,
+			"isInsideMode": false,
+			"initDataType": "none",
+			"initData": "",
+			"buttons": []
+		}
+	]
+}
